@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07110d">
+<title>CYBERGUARD — Кибербезопасность</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#top">CYBER<span>GUARD</span></a><nav id="nav"><a href="#threats">Угрозы</a><a href="#protect">Защита</a><a href="#password">Пароли</a><a href="#quiz">Тест</a></nav><button class="menu" id="menu" aria-label="Открыть меню">☰</button></div></header>
+<main id="top">
+<div class="wrap hero">
+ <div><div class="eyebrow">Твоя безопасность — в твоих руках</div><h1>Защити себя<br>в <em>цифровом мире.</em></h1><p>Узнай, как работают киберугрозы, научись распознавать мошенничество и защищать свои данные в интернете.</p><div class="actions"><a class="btn primary" href="#protect">Изучить основы →</a><a class="btn secondary" href="#quiz">Пройти тест</a></div></div>
+ <div class="shield"><div class="orb"><div class="shield-icon">🛡️</div></div><div class="float f1">● СИСТЕМА ЗАЩИЩЕНА</div><div class="float f2">🔒 ДАННЫЕ ПОД ЗАЩИТОЙ</div></div>
+</div>
+<section id="threats"><div class="wrap"><div class="section-head"><div class="eyebrow">01 / Угрозы</div><h2>Знай своего цифрового противника</h2><p>Кибератаки могут затронуть любого. Понимание основных угроз — первый шаг к защите.</p></div>
+<div class="grid">
+ <article class="card"><div class="ico">🎣</div><h3>Фишинг</h3><p>Поддельные письма, сайты и сообщения, которые пытаются выманить пароли, данные карт или другую личную информацию.</p><span class="tag">ПРОВЕРЯЙ ССЫЛКИ</span></article>
+ <article class="card"><div class="ico">🦠</div><h3>Вредоносное ПО</h3><p>Программы, которые могут украсть данные, следить за действиями или повредить устройство.</p><span class="tag">СКАЧИВАЙ ИЗ НАДЁЖНЫХ ИСТОЧНИКОВ</span></article>
+ <article class="card"><div class="ico">🔓</div><h3>Взлом аккаунта</h3><p>Получение доступа к чужой учётной записи через слабые или повторно используемые пароли и утечки данных.</p><span class="tag">ВКЛЮЧАЙ 2FA</span></article>
+</div></div></section>
+<section id="protect"><div class="wrap"><div class="section-head"><div class="eyebrow">02 / Защита</div><h2>7 привычек цифровой безопасности</h2><p>Простые действия, которые заметно снижают риск стать жертвой кибератаки.</p></div>
+<div class="split"><div class="panel"><h3>Твой чек-лист</h3><ul class="checklist"><li>Используй уникальный пароль для каждого аккаунта</li><li>Включи двухфакторную аутентификацию</li><li>Обновляй систему и приложения</li><li>Не открывай подозрительные вложения</li></ul></div><div class="panel"><h3>Ещё четыре правила</h3><ul class="checklist"><li>Проверяй адрес сайта перед входом</li><li>Не сообщай коды подтверждения другим</li><li>Делай резервные копии важных файлов</li><li>Не подключайся к неизвестным Wi-Fi без необходимости</li></ul></div></div></div></section>
+<section id="password"><div class="wrap"><div class="section-head"><div class="eyebrow">03 / Пароли</div><h2>Проверь надёжность пароля</h2><p>Интерактивная демонстрация оценивает длину и разнообразие символов прямо в браузере.</p></div>
+<div class="panel tool"><label for="pass">Введи пример пароля</label><input id="pass" type="password" placeholder="Например: MyExample!2026" autocomplete="off"><div class="meter"><span id="bar"></span></div><strong id="strength">Оценка появится здесь</strong><p class="hint" id="advice">Используй длинную уникальную фразу, которую трудно угадать.</p><p class="warning">Важно: не вводи настоящий пароль. Это учебный пример; данные никуда не отправляются.</p></div></div></section>
+<section id="quiz"><div class="wrap"><div class="section-head"><div class="eyebrow">04 / Проверка знаний</div><h2>Мини-тест по кибербезопасности</h2><p>Выбери правильный ответ и проверь, насколько хорошо ты разбираешься в цифровой защите.</p></div>
+<div class="panel"><div id="question" class="quiz-q"></div><div id="answers" class="answers"></div><div class="result" id="result" aria-live="polite"></div><button class="btn primary" id="next" style="margin-top:15px">Следующий вопрос →</button></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 CYBERGUARD · Учебный проект</span><span>Думай прежде, чем нажимать.</span></div></footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
